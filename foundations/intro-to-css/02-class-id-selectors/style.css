@@ -1,1 +1,5 @@
 /* Add CSS Styling */
+.odd-numbers{
+    background-color: #e86bc2;
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
