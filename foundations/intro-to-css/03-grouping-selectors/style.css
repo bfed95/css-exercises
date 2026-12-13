@@ -5,3 +5,10 @@
     font-size: 28px;
     font: Helvetica, "Times New Roman", Sans-serif;
 }
+.one{
+    background-color: black;
+    color: white;
+}
+.two{
+    background-color: yellow;
+}
